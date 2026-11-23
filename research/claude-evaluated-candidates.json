@@ -6,7 +6,7 @@
   "source_type": "AI-generated research evaluation; scores are evidence-readiness, not sales forecasts",
   "status": "research_only_not_approved_for_posting",
   "expected_count": 8,
-  "evaluated_count": 8,
+  "evaluated_count": 9,
   "unmatched_item_codes": [
     "gekiyasukaguya:10023096"
   ],
@@ -142,7 +142,31 @@
       "current_stock": "unverified",
       "approved_for_posting": false,
       "posting_decision": "BLOCK"
+    },
+    {
+      "item_code": "k-style:10002004",
+      "prior_reviewed_product_name": "水筒 ジャグボトルスタンド TOWER コップ立て マグボトルスタンド 水切りスタンド 水切り 乾燥 ボトルスタンド 山崎実業 キッチン整理用品 タワー 便利グッズ 暮らし マグボトル 水筒ラック 北欧 【K-Style】 ワイドジャグボトルスタンド 121",
+      "price_jpy": 3850,
+      "merchant_url": "https://item.rakuten.co.jp/k-style/kom01_121_bottle/",
+      "shop_name": "家具・雑貨 K-Style. 楽天市場店",
+      "review_count_api_snapshot": 157,
+      "review_average_api_snapshot": 4.86,
+      "price_source": "Rakuten API snapshot 2026-11-23T07:33:35.657864+00:00; historical, not live",
+      "evidence_readiness_score": 50,
+      "missing_evidence": [
+        "女性40-60歳向けの具体的な使用事例や評価データ",
+        "健康や生活シーンでの適合性の明示的証拠",
+        "長期間使用した際の耐久性・効果のエビデンス"
+      ],
+      "target_fit_hypothesis": "40〜60歳女性の日常の水筒やジャグの乾燥・整理に便利で使いやすい製品である可能性がある。",
+      "evidence_based_reason": "商品説明には水筒やジャグの乾燥に便利なスタンドであること、シンプルでコンパクトな設計であることが記載されている。ただし、ユーザー属性や年齢層向けの評価情報はなく、この年齢層の女性に特化した利点の提示もない。",
+      "risks": "40〜60歳女性に特化した証拠がないため、実際の使用感やニーズにそぐわない可能性がある。商品機能面に注目した一般的評価にとどまること。また、高齢者の手や力の問題、設置場所の事情と合致しない場合も考慮が必要。",
+      "sales_evidence": "unverified",
+      "affiliate_attribution": "unverified",
+      "current_stock": "unverified",
+      "approved_for_posting": false,
+      "posting_decision": "BLOCK"
     }
   ],
-  "updated_at": "2026-10-27T09:37:53.662572+00:00"
+  "updated_at": "2026-11-23T07:33:35.657864+00:00"
 }
