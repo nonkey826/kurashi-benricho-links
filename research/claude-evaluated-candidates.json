@@ -6,7 +6,7 @@
   "source_type": "AI-generated research evaluation; scores are evidence-readiness, not sales forecasts",
   "status": "research_only_not_approved_for_posting",
   "expected_count": 8,
-  "evaluated_count": 9,
+  "evaluated_count": 10,
   "unmatched_item_codes": [
     "gekiyasukaguya:10023096"
   ],
@@ -166,7 +166,31 @@
       "current_stock": "unverified",
       "approved_for_posting": false,
       "posting_decision": "BLOCK"
+    },
+    {
+      "item_code": "auc-sovie-store:10000623",
+      "prior_reviewed_product_name": "Levolva 汎用ヘッドスペースネット ミニバン向け【オシャレなルーフネット マルチネット オーバーヘッドネット ラゲッジネット 天井ネット 車用収納グッズ 荷物 天井収納 車中泊グッズ 便利グッズ カスタムパーツ 災害 防災グッズ メール便発送】【SOVIE】",
+      "price_jpy": 3300,
+      "merchant_url": "https://item.rakuten.co.jp/auc-sovie-store/lvhn-01/",
+      "shop_name": "カーアクセサリーストア【SOVIE】",
+      "review_count_api_snapshot": 116,
+      "review_average_api_snapshot": 4.34,
+      "price_source": "Rakuten API snapshot 2026-11-30T08:15:15.127956+00:00; historical, not live",
+      "evidence_readiness_score": 30,
+      "missing_evidence": [
+        "女性対象の具体的な利用シナリオやニーズに関する情報",
+        "40-60歳の女性に特化した利便性や効果の証明",
+        "使用感や満足度に関する性別・年齢層別レビュー詳細"
+      ],
+      "target_fit_hypothesis": "40-60歳の女性が車中泊やアウトドア時に車内収納を便利に使える商品である可能性がある",
+      "evidence_based_reason": "製品説明に車中泊やアウトドアでの使用例があり、汎用的な車内収納グッズとして機能するが、対象年齢や性別に特化した情報は提供されていないため、限定的な証拠しかない。",
+      "risks": "ターゲット層への具体的メリットが示されておらず、使い勝手や安全面での注意事項もあるため誤用リスクや満足度不足の可能性がある。",
+      "sales_evidence": "unverified",
+      "affiliate_attribution": "unverified",
+      "current_stock": "unverified",
+      "approved_for_posting": false,
+      "posting_decision": "BLOCK"
     }
   ],
-  "updated_at": "2026-11-23T07:33:35.657864+00:00"
+  "updated_at": "2026-11-30T08:15:15.127956+00:00"
 }
